@@ -1,0 +1,17 @@
+# env
+.env
+*.pem
+*.key
+
+# modules
+node_modules/
+__pycache__/
+dist/
+build/
+
+# system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
